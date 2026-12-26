@@ -23,8 +23,8 @@ metadata:
         options:
           - value: duckduckgo
             label: "DuckDuckGo"
-          - value: google
-            label: "Google"
+          - value: keenable
+            label: "Keenable"
           - value: bing
             label: "Bing"
       - key: max_results
@@ -61,7 +61,7 @@ Look up Python documentation
 | Engine | Privacy | API Key |
 |--------|---------|---------|
 | DuckDuckGo | High | Not required |
-| Google | Low | Required |
+| Keenable | API key | Required |
 | Bing | Medium | Required |
 
 ## API
@@ -76,10 +76,13 @@ curl -s "https://api.duckduckgo.com/?q=query&format=json"
 curl -s "https://html.duckduckgo.com/html/?q=query"
 ```
 
-### Google Custom Search
+### Keenable
 
 ```bash
-curl -s "https://www.googleapis.com/customsearch/v1?key=KEY&cx=CX&q=query"
+curl -s -X POST "https://api.keenable.ai/v1/search" \
+  -H "Content-Type: application/json" \
+  -H "X-API-Key: $KEENABLE_API_KEY" \
+  -d '{"query":"query","max_results":5}'
 ```
 
 ## Output Format

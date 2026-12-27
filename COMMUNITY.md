@@ -12,6 +12,7 @@ Items that contributors built and published in Girru Store.
 | Item | Kind | What it does | Built by |
 |---|---|---|---|
 | [AI/ML API](https://github.com/Dpro-at/girru-store/tree/main/mcp/aimlapi) | MCP | A remote MCP server for web search, document parsing, social and SEO data, and AI models, with usage billed pay-as-you-go to your own AI/ML API account. | [@afzalsag](https://github.com/afzalsag) |
+| [MartLLM](https://github.com/Dpro-at/girru-store/tree/main/mcp/martllm) | MCP | A remote MCP server for making and editing pictures, videos, music and speech with many models, with usage billed pay-as-you-go to your own MartLLM balance. | [@al-global-tech](https://github.com/al-global-tech) |
 <!-- COMMUNITY-ROWS:END -->
 
 ### Add your item to this list
@@ -20,10 +21,12 @@ Items that contributors built and published in Girru Store.
 2. Open a pull request in this repository that adds one row to the table above:
 
    ```markdown
-   | [Your item](https://github.com/Dpro-at/girru-store/tree/main/<folder>/<id>) | App, MCP, Skill, Specialty, Setup or Avatar | One short sentence | [@your-github-name](https://github.com/your-github-name) |
+   | [Your item](https://github.com/Dpro-at/girru-store/tree/main/<folder>/<id>) | App, MCP, Skill, Specialty, Avatar or Model provider | One short sentence | [@your-github-name](https://github.com/your-github-name) |
    ```
 
 3. Link the merged Store pull request in your pull request's description.
+
+A model provider lives in `providers/<id>`: follow the Store's [model provider guide](https://github.com/Dpro-at/girru-store/blob/main/docs/model-providers.md), then add the row here in the same way.
 
 Rules for a row: only items already merged in Girru Store; one row per item, in English, with a plain one-sentence description. If using the item costs money with its maker, say so in the row and set the item's `pricing` in Girru Store to match: `free_plan` (free with a paid plan) or `usage` (pay as you go, for example a bring-your-own-key service), with `"billedBy": "provider"`. Girru then shows "Pay as you go" or "Free plan" instead of "Free".
 
